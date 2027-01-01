@@ -7,7 +7,7 @@
 **Build a robot, wire it, write its code and drive it, all on your computer.**<br>
 A Windows app for people who want to learn robots and electronics without buying anything first.
 
-[What you can do](#what-you-can-do) · [Finished robots](#nine-finished-robots) · [Circuit lab](#the-circuit-lab) · [Get the app](#get-the-app)
+[What you can do](#what-you-can-do) · [Finished robots](#ten-finished-robots) · [Circuit lab](#the-circuit-lab) · [Get the app](#get-the-app)
 
 **[Download the app for Windows](https://github.com/Phukit-Time/robot-workshop-app/releases/latest/download/Robot-Workshop.zip)** (about 160 MB)
 
@@ -19,10 +19,10 @@ A Windows app for people who want to learn robots and electronics without buying
 
 ## In short
 
-- **146 robot parts** that you screw, clip and plug together: plates, brackets, motors, wheels, boards, batteries, sensors, lights and screens.
+- **148 robot parts** that you screw, clip and plug together: plates, brackets, motors, wheels, boards, batteries, sensors, lights and screens.
 - **Real Arduino code** runs the robot. You can change it and see at once what happens.
 - **Electricity and weight count.** With a wrong wire the robot has no power or doesn't listen, and a weak motor can't lift a heavy arm.
-- **9 finished robots**, each with a guide that shows every step.
+- **10 finished robots**, each with a guide that shows every step.
 - **A circuit lab** with a breadboard, 312 parts and 90 ready-made circuits.
 - **Two robots in one room.** They see each other, talk by radio and do a job together.
 - **17 missions**, from switching on a light to a tower that two robots build.
@@ -68,7 +68,7 @@ Press `Add a robot`, and a second one comes into the room: another finished robo
 
 <img src="pictures/team.jpg" alt="The claw car holds a red block over yellow corners on the floor. The robot arm waits next to its tower">
 
-## Nine finished robots
+## Ten finished robots
 
 Open one and drive it, or let the guide show you how to build it.
 
@@ -86,6 +86,7 @@ Open one and drive it, or let the guide show you how to build it.
 <td align="center" valign="top" width="25%"><img src="pictures/robots/radar3.jpg" alt="3D radar"><br><b>3D radar</b><br>Maps a whole room in 3D<br><sub>14 steps</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><img src="pictures/robots/cone.jpg" alt="Fast 3D radar"><br><b>Fast 3D radar</b><br>Maps a whole room in 5 seconds<br><sub>14 steps</sub></td>
 <td align="center" valign="top" width="25%"><img src="pictures/robots/dome.jpg" alt="Laser dome"><br><b>Laser dome</b><br>You aim a laser, all the way round<br><sub>15 steps</sub></td>
 </tr>
 </table>
@@ -94,7 +95,7 @@ The room radar turns a laser sensor and draws the walls and boxes that it finds:
 
 <img src="pictures/radar.jpg" alt="Left, the room seen from above. Right, the map that the radar drew of it">
 
-The 3D radar has a second servo, so its laser also looks up and over. You can turn its map with the mouse:
+The 3D radar has a second servo, so its laser also looks up and over. It maps the whole room in about 45 seconds, or in 20 with a quick look. The fast 3D radar has a sensor that sees 64 places at once, in a cone: about 5 seconds, a little less exact. You can turn the map with the mouse:
 
 <img src="pictures/radar3.jpg" alt="Left, a room with a table, a shelf, boxes and a drum. Right, the 3D map that the radar made of it">
 
